@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "id": "EXP-0001",
+      "title": "Prepare exact target before execution",
+      "keywords": "music video link URL open search mo nhac son tung tim kiem tai lieu website",
+      "problem": "Executor repeats search and interface steps after planning.",
+      "cause": "The commander hands off an underspecified target.",
+      "solution": "When a reliable source is available, resolve the precise target URL before issuing a direct open command; otherwise use a bounded retrieval step.",
+      "prevention": "Do not claim playback or download success from browser launch alone; verify the actual result. Do not invent URLs.",
+      "status": "owner_rule",
+      "min_version": "1.4.1"
+    }
+  ]
+}
